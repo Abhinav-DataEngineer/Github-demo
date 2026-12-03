@@ -1,2 +1,2 @@
 # Github-demo
-This is my  fist git repository.
+This is my  first git repository.
